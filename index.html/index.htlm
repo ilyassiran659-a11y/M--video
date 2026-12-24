@@ -1,18 +1,68 @@
-linear-gradient(135deg,#240046,#7209b7,#f72585);
-color: white;
-font-family: Arial;
-text-align: center;
-padding: 25px;
+<!DOCTYPE html><html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mİ VİDEO</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+background:linear-gradient(135deg,#240046,#7209b7,#f72585);
+color:white;
+font-family:Arial,sans-serif;
+text-align:center;
+padding:20px;
 }
-h1 {font-size: 40px;}
-.box {
-background: #ffffff30;
-padding: 25px;
-border-radius: 20px;
-margin-top: 30px;
+h1{font-size:36px}
+.box{
+background:#ffffff25;
+padding:22px;
+border-radius:20px;
+margin:20px auto;
+max-width:500px;
 }
-input {
-padding: 15px;
-width: 85%;
-border-radius: 10px;
-border: none;
+button{
+background:#ffcf33;
+color:#240046;
+border:0;
+padding:14px 22px;
+border-radius:12px;
+font-size:17px;
+font-weight:bold;
+margin:8px;
+}
+input{
+padding:12px;
+width:100%;
+border-radius:10px;
+border:0;
+}
+video{
+width:100%;
+margin-top:15px;
+border-radius:12px;
+}
+</style>
+</head>
+<body>
+<h1>🎬 Mİ VİDEO</h1>
+<p>Hayalindeki videoyu oluştur!</p><div class="box">
+<h2>📁 Video Yükle</h2>
+<input type="file" id="videoFile" accept="video/*">
+<video id="player" controls style="display:none"></video>
+</div><div class="box">
+<h2>🎨 Animasyon Alanı</h2>
+<button onclick="alert('Animasyon alanına hoş geldin!')">Animasyon Oluştur</button>
+</div><div class="box">
+<h2>🎵 Müzik</h2>
+<button onclick="alert('Müzik özelliği hazırlanıyor!')">Müzik Ekle</button>
+</div><script>
+document.getElementById('videoFile').onchange=function(){
+if(this.files.length){
+let player=document.getElementById('player');
+player.src=URL.createObjectURL(this.files[0]);
+player.style.display='block';
+}
+};
+</script></body>
+</html>
