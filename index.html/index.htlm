@@ -1,0 +1,18 @@
+linear-gradient(135deg,#240046,#7209b7,#f72585);
+color: white;
+font-family: Arial;
+text-align: center;
+padding: 25px;
+}
+h1 {font-size: 40px;}
+.box {
+background: #ffffff30;
+padding: 25px;
+border-radius: 20px;
+margin-top: 30px;
+}
+input {
+padding: 15px;
+width: 85%;
+border-radius: 10px;
+border: none;
